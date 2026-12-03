@@ -49,3 +49,8 @@ Este projeto demonstra conhecimentos em:
 ---
 
 Projeto desenvolvido como parte do meu portfólio de **Ciência de Dados e Inteligência Artificial**.
+### Análise de entregas da Olist
+
+Neste projeto, analisei os prazos de entrega da Olist e comparei o percentual de entregas atrasadas por região do Brasil. O notebook inclui o código em Python e os gráficos da análise.
+
+[Ver análise e dashboard de entregas](./Projeto_Logistica_Olist.ipynb)
